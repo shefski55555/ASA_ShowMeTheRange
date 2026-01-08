@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "DE0E7C134B72F4BA1BE439A3289E1061",
+	"FriendlyName": "Show Me The Range!",
+	"Description": "Adds pickup range indicators to Dung Beetles, Oviraptors and Pegomastax&cf_ugcID=1294974",
+	"Category": "UGC",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/ark-survival-ascended/mods/show-me-the-range",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"ExplicitlyLoaded": true
+}

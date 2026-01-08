@@ -1,0 +1,1 @@
+Adds the option to show an estimated pickup range for Dung beetles, Oviraptors and Pegomastax
